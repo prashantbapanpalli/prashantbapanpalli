@@ -4,7 +4,7 @@
 
 Finding the right government scheme, filing the right application and estimating what a season will bring still cost Indian citizens hours or guesswork. My projects take on that problem with retrieval, machine learning and AI agents, and I measure every one of them against a baseline.
 
-BCA '27 · Karnatak University, Dharwad · Heading for an MSc in Computer Science (AI & Data) in Europe, 2027
+BCA '27 · Karnatak University, Dharwad · Heading for an MSc in Computer Science in Europe, 2027
 
 ---
 
